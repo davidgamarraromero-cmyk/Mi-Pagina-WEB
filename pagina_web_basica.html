@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Página Web</title>
+  <style>
+    :root {
+      --bg: #f4f4f5;
+      --text: #1f1f1f;
+      --primary: #2e3a46;
+      --primary-light: #3c4a57;
+      --accent: #8aa3b8;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary);
+      color: var(--white);
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 1.3rem;
+      letter-spacing: 0.5px;
+    }
+
+    nav {
+      background: var(--primary-light);
+      padding: 12px 0;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    nav a {
+      color: var(--white);
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: opacity 0.2s ease;
+    }
+
+    nav a:hover {
+      opacity: 0.7;
+    }
+
+    section {
+      padding: 50px 30px;
+      max-width: 900px;
+      margin: 40px auto;
+      background: var(--white);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: var(--primary);
+      margin-bottom: 15px;
+      font-size: 1.6rem;
+    }
+
+    p {
+      color: var(--text);
+      font-size: 1rem;
+      margin-top: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: var(--primary);
+      color: var(--white);
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bienvenido a Mi Página Web</h1>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p>Este es el contenido de la sección de inicio. Aquí puedes escribir una presentación, información general o lo que desees mostrar primero.</p>
+  </section>
+
+  <section id="servicios" style="margin-top: 30px;">
+    <h2>Servicios</h2>
+    <p>Aquí puedes describir los servicios que ofreces, productos o información importante sobre tu negocio o proyecto.</p>
+  </section>
+
+  <section id="contacto" style="margin-top: 30px;">
+    <h2>Contacto</h2>
+    <p>Puedes agregar tu correo, teléfono o un formulario de contacto.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Mi Página Web - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
